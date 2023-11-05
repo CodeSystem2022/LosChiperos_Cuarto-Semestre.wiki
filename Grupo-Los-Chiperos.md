@@ -9,6 +9,17 @@ Bienvenido a la Wiki de nuestro repositorio. Aquí encontrarás recursos útiles
 * [Inicio](https://chat.openai.com/c/Inicio.md): Una introducción a la Wiki y una descripción general de los contenidos.
 ## 
 
+### Colaboradores
+* [Lista de Colaboradores](https://chat.openai.com/c/Colaboradores.md): 
+1. Barrios Schallmoser Juan José
+1. Pertus Angelo Martin
+1. Cristian Alderete
+1. Gonzalo Araya
+1. David Mercado
+1. Leo Valdez
+1. Agustin Gomez
+1. Nicolas Zelarayan
+
 ### Python
 * [Guía de Instalación de Python](https://chat.openai.com/c/Python/Guia-Instalacion.md): Instrucciones detalladas para instalar Python en diferentes sistemas operativos.
 
